@@ -143,8 +143,8 @@
       <a class="portal-plane portal-plane--one" href="https://crystlquant.com" target="_blank" rel="noopener noreferrer">
         <img src="${url('assets/crystlquant-logo.png')}" alt=""><span class="portal-copy"><span>CrystlQuant</span><small>World 01 · Forecasting</small></span>
       </a>
-      <a class="portal-plane portal-plane--two" href="https://underfolio.com/?src=crystllabs" target="_blank" rel="noopener noreferrer">
-        <img src="${url('assets/underfolio-icon.png')}" alt=""><span class="portal-copy"><span>Underfolio</span><small>World 02 · Market history</small></span>
+      <a class="portal-plane portal-plane--two" href="https://rivalcanary.com/?src=crystllabs" target="_blank" rel="noopener noreferrer">
+        <img src="${url('assets/rivalcanary-icon.png')}" alt=""><span class="portal-copy"><span>Rival Canary</span><small>World 02 · Competitor watch</small></span>
       </a>
       <a class="portal-plane portal-plane--three" href="https://thekimchipremium.com/" target="_blank" rel="noopener noreferrer">
         <img src="${url('assets/kimchi-icon.png')}" alt=""><span class="portal-copy"><span>The Kimchi Premium</span><small>World 03 · Korean markets</small></span>
